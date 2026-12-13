@@ -22,4 +22,4 @@ https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_202
 
 * DEMO.html содержит интерфейс и слепок данных трех срезов.
 * claude_us_analysis.ipynb в папке notebooks содержит подготовку данных, модели и полные результаты.
-* release_monitor/ содержит пакетный скрипт, февральскую базу, пример CSV и тесты изменения схемы.
+* release_monitor содержит пакетный скрипт, февральскую базу, пример CSV и тесты изменения схемы.
